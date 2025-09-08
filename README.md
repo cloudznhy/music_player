@@ -1,5 +1,3 @@
-#### 项目是跟着b站的教程做的https://www.bilibili.com/video/BV11J4m187H2/?spm_id_from=333.1387.homepage.video_card.click  
-#### 自己加了一些数据库与多线程的内容
 # 配置
 ### 网易云api https://github.com/ZainCheung/netease-cloud-api?tab=readme-ov-file
 ### api配置https://blog.csdn.net/calmdownn/article/details/127830825
